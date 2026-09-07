@@ -4,10 +4,10 @@ term: NFC
 section: identity-and-carriers
 terms:
   - type: abbreviation
-    normative_status: preferred
+    normative_status: admitted
     designation: NFC
   - type: expression
-    normative_status: admitted
+    normative_status: preferred
     designation: near field communication
 definition: >-
   subset of HF passive radio-frequency identification with low range

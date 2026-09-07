@@ -4,10 +4,10 @@ term: RTO
 section: trust-and-verification
 terms:
   - type: abbreviation
-    normative_status: preferred
+    normative_status: admitted
     designation: RTO
   - type: expression
-    normative_status: admitted
+    normative_status: preferred
     designation: Recovery Time Objective
 definition: >-
   period of time within which minimum levels of services and/or products and the supporting systems, applications, or functions must be recovered after a disruption has occurred

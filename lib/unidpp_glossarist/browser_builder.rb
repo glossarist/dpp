@@ -92,6 +92,7 @@ module UnidppGlossarist
 
     def build_managed(concept)
       Glossarist::V3::ManagedConcept.new(
+        schema_version: "3",
         status: "valid",
         data: {
           id: concept.termid,
@@ -107,11 +108,22 @@ module UnidppGlossarist
     end
 
     def build_localized(concept)
+      # One preferred designation per concept (glossarist GLS-301/302):
+      # where both an expression and an abbreviation exist, the expression
+      # is preferred and the abbreviation is admitted; a lone abbreviation
+      # stays preferred.
+      has_expression = concept.terms.any? { |t| t.type != "abbreviation" }
       Glossarist::V3::LocalizedConcept.new(
         termid: concept.termid,
         data: {
           language_code: "eng",
-          terms: concept.terms.map { |term| build_designation(term) },
+          terms: concept.terms.map { |term|
+            status = term.normative_status
+            if term.type == "abbreviation" && status == "preferred" && has_expression
+              status = "admitted"
+            end
+            build_designation(term, status)
+          },
           definition: [Glossarist::V3::DetailedDefinition.new(content: concept.definition)],
           notes: Array(concept.notes).map { |n| Glossarist::V3::DetailedDefinition.new(content: n) },
           examples: Array(concept.examples).map { |e| Glossarist::V3::DetailedDefinition.new(content: e) },
@@ -120,11 +132,11 @@ module UnidppGlossarist
       ).tap { |lc| lc.id = "#{concept.termid}-eng" }
     end
 
-    def build_designation(term)
+    def build_designation(term, status)
       klass = term.type == "abbreviation" ? Glossarist::Designation::Abbreviation : Glossarist::Designation::Expression
       klass.new(
         designation: term.designation,
-        normative_status: term.normative_status,
+        normative_status: status,
       )
     end
 
@@ -162,7 +174,7 @@ module UnidppGlossarist
         "description"    => { "eng" => DESCRIPTION },
         "sections"       => Sections.all.map do |slug|
           {
-            "id"       => slug,
+            "id"       => "section-#{slug}",
             "names"    => { "eng" => Sections.title_for(slug) },
             "children" => [],
           }

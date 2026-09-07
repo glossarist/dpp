@@ -4,10 +4,10 @@ term: RPO
 section: trust-and-verification
 terms:
   - type: abbreviation
-    normative_status: preferred
+    normative_status: admitted
     designation: RPO
   - type: expression
-    normative_status: admitted
+    normative_status: preferred
     designation: recovery point objective
 definition: >-
   point in time to which data must be recovered after a disruption has occurred
