@@ -20,5 +20,6 @@ sources:
     type: authoritative
   - origin:
       ref: "ISO 59004:2024"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

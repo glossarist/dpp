@@ -13,9 +13,4 @@ notes:
     When a future regime issues passports for the object class it adopts the recorded dormant identifiers rather than minting new ones, so that the installed base connects retroactively through its build records.
   - >-
     Inputs are recorded even when no passport exists behind them yet; minting fresh identifiers would orphan the installed base.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "The passport relationship algebra; deepening granularity"
-    type: proposed
 language_code: eng

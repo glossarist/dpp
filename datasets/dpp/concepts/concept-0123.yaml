@@ -19,5 +19,6 @@ sources:
   - origin:
       ref: "ISO 22095:2020"
       clause: "3.3.4"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

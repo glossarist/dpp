@@ -19,7 +19,8 @@ sources:
   - origin:
       ref: "ISO 7498-2:1989"
       clause: "3.3.21"
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Note to entry added.
 language_code: eng

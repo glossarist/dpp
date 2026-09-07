@@ -13,9 +13,4 @@ notes:
     Installation history is value-relevant provenance: a harvested battery sold standalone carries its service interval and removal reason, and the used-parts market runs on this.
   - >-
     A harvested part is second-hand-once-removed: no longer sellable as new, with warranty scope and service economics that rode the parent during installation.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "The passport relationship algebra (association / derivation / installation / membership)"
-    type: proposed
 language_code: eng

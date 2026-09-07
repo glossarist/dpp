@@ -13,9 +13,4 @@ notes:
     Proof of binding is distinct from knowledge of parent: verifiable modes establish that the child is validly installed in some parent under a given profile (warranty, compliance) without revealing which parent; full disclosure occurs only by ceremony.
   - >-
     An optional escrow envelope under a threshold trustee (concept dpp-0137) accompanies the commitment where future disclosure must remain possible.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Visibility, blind edges, and enumeration resistance"
-    type: proposed
 language_code: eng

@@ -18,5 +18,6 @@ sources:
     type: authoritative
   - origin:
       ref: IEC 62569-1
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

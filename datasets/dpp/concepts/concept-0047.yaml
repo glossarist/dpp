@@ -15,5 +15,6 @@ sources:
     type: authoritative
   - origin:
       ref: "ISO 24533-2:2022"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

@@ -16,5 +16,6 @@ sources:
   - origin:
       ref: "IEC 63278-1:2023; IEC 61666:2010+AMD1:2021 CSV"
       clause: "3.6"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

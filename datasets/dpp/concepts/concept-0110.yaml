@@ -20,7 +20,8 @@ sources:
     type: authoritative
   - origin:
       ref: Glossary Industrie 4.0
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Editorial changes.
 language_code: eng

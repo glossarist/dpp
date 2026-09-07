@@ -15,9 +15,4 @@ notes:
     Predicate triggers include time predicates: an object becoming older than a given age is a clock-fired applicability event, handled by the dated-binding machinery so that applicability attaches without human declaration.
   - >-
     The expression "characteristic profile trigger" denotes this predicate as used by a characteristic profile and is folded into this concept rather than recorded separately.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "The regional/national profile model (stream 11)"
-    type: proposed
 language_code: eng

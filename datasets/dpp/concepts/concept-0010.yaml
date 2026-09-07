@@ -19,7 +19,8 @@ sources:
   - origin:
       ref: ISO/IEC 6523-1
       clause: "3.6"
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       “registered” removed.
 language_code: eng

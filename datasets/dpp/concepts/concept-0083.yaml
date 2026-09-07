@@ -16,5 +16,6 @@ sources:
   - origin:
       ref: "ISO/IEC Guide 2:2004"
       clause: "1.4"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

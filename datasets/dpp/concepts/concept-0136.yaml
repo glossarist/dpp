@@ -15,9 +15,4 @@ notes:
     Blind is the default for consumer installations, because even the object-to-household linkage is personal data requiring a GDPR or PIPL legal basis per profile.
   - >-
     Rationale: a traversable graph with entitled upstream observers is surveillance infrastructure; post-sale visibility into instance state is owner-push or authority-based, never maker-pull.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Visibility, blind edges, and enumeration resistance"
-    type: proposed
 language_code: eng

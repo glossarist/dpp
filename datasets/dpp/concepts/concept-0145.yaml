@@ -15,9 +15,4 @@ notes:
     Precedence between a calibrated device measurement and an attestor observation is itself a metrological hierarchy question.
   - >-
     Freshness and verification requirements must be satisfiable by the subject's capability class: demanding live freshness from an S0 (silent) product is an unsatisfiable profile.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Passive twin → active twin: the paradigm axis"
-    type: proposed
 language_code: eng

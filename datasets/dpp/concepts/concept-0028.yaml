@@ -16,7 +16,8 @@ sources:
   - origin:
       ref: "EN 18220:2026"
       clause: "3.3"
-    type: authoritatives-equivalent
+    type: authoritative
+    status: similar
     modification: >-
       Internal cross-reference decoration differs (“term 3.10”); the definition is equivalent.
 language_code: eng

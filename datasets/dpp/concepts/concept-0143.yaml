@@ -15,9 +15,4 @@ notes:
     Absorption is regime-temporal rather than permanent: absorbed inputs are recorded at the finest available granularity as dormant identifiers (concept dpp-0135), issuable by adoption when a future regime requires passports for the object class.
   - >-
     Carried in the EXPRESS core as part of the PassportLink binding {method, recoverability}.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "The passport relationship algebra (association / derivation / installation / membership)"
-    type: proposed
 language_code: eng

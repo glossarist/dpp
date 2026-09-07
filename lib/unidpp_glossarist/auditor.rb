@@ -98,17 +98,14 @@ module UnidppGlossarist
 
       errs << "#{file_name}: language_code must be eng" unless concept.language_code == "eng"
 
-      if concept.sources.empty?
-        errs << "#{file_name}: sources[] is empty"
-      else
-        concept.sources.each_with_index do |s, i|
-          errs << "#{file_name}: sources[#{i}].origin.ref is empty" if s.ref.to_s.strip.empty?
-          unless SOURCE_TYPES.include?(s.type)
-            errs << "#{file_name}: sources[#{i}].type #{s.type.inspect} is invalid"
-          end
-          if s.modification_required? && s.modification.to_s.strip.empty?
-            errs << "#{file_name}: sources[#{i}] is conflicting but has no modification"
-          end
+      # A concept with no sources is authored here — valid, no citation needed.
+      concept.sources&.each_with_index do |s, i|
+        errs << "#{file_name}: sources[#{i}].origin.ref is empty" if s.ref.to_s.strip.empty?
+        unless SOURCE_TYPES.include?(s.type)
+          errs << "#{file_name}: sources[#{i}].type #{s.type.inspect} is invalid"
+        end
+        if s.modification_required? && s.modification.to_s.strip.empty?
+          errs << "#{file_name}: sources[#{i}] requires modification for status #{s.status.inspect}"
         end
       end
 

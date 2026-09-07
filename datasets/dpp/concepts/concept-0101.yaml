@@ -22,7 +22,8 @@ sources:
     type: authoritative
   - origin:
       ref: Glossary Industrie 4.0
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Removed “Industrie 4.0” from “Industrie 4.0 component” and minor changes.
 language_code: eng

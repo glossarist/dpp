@@ -22,7 +22,8 @@ sources:
     type: authoritative
   - origin:
       ref: "IEC 63278-1:2023"
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Editorial changes.
 language_code: eng

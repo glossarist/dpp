@@ -23,5 +23,6 @@ sources:
     type: authoritative
   - origin:
       ref: "ISO 5157:2023"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

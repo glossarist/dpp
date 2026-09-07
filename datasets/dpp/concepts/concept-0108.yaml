@@ -20,7 +20,8 @@ sources:
     type: authoritative
   - origin:
       ref: "IEC 62890:2016, 3.1.16 65/617/CDV"
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Editorial changes.
 language_code: eng

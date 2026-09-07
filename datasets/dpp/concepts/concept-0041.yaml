@@ -18,5 +18,6 @@ sources:
     type: authoritative
   - origin:
       ref: ISO 9000
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

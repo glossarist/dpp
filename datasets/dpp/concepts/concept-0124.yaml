@@ -15,9 +15,4 @@ notes:
     Each profile is a projection function, view(twinState, profile, actor), whose projection may transform and not merely select.
   - >-
     Profiles constrain and transform; inter-profile disagreement is expected and auditable, while intra-class contradiction is an integrity incident (single definition, many constraints).
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Profiles and jurisdiction (stream 11)"
-    type: proposed
 language_code: eng

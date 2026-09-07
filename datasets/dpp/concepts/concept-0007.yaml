@@ -12,7 +12,7 @@ notes:
   - >-
     For more information, see ISO/IEC 15459-1.
   - >-
-    Harmonization note (UniDPP): EN 18219:2026 and EN 18220:2026 define “unique identifier” as a string of characters required to be unique; see concept dpp-0006.
+    EN 18219:2026 and EN 18220:2026 define “unique identifier” as a string of characters required to be unique; see concept dpp-0006.
 sources:
   - origin:
       ref: "CWA 18291:2025"
@@ -21,5 +21,6 @@ sources:
   - origin:
       ref: "ISO 29404:2015"
       clause: "3.26"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

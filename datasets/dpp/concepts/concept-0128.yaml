@@ -15,9 +15,4 @@ notes:
     Jurisdiction stamps on a foreign-issued passport correspond to visas; entry and exit stamps correspond to verifier custody events.
   - >-
     Stamps may carry quantity context, inherited by downstream transformations.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Semantic exchange, stamps, and the transformation algebra"
-    type: proposed
 language_code: eng

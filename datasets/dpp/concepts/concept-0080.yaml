@@ -19,7 +19,8 @@ sources:
   - origin:
       ref: "ISO/IEC 17000:2020"
       clause: "4.2"
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       The synonym “object of conformity assessment” has been deleted and Note 1 to entry has been deleted.
 language_code: eng

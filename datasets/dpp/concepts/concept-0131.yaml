@@ -13,9 +13,4 @@ notes:
     The three-tier degradation ladder comprises Tier A (carrier-embedded minimum), Tier B (served full passport) and Tier C (archival).
   - >-
     Stale or offline data degrades explicitly through freshness verdicts and never passes silently.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Composition, projection, and offline operation"
-    type: proposed
 language_code: eng

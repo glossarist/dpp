@@ -13,9 +13,4 @@ notes:
     Characteristic profiles split into regulatory-triggered profiles (for example CITES species content, cultural-goods import controls, art-market due diligence, conflict-minerals origin) and voluntary value profiles (for example provenance and grading for antiques and collectibles).
   - >-
     Predicate triggers include time predicates: an object becoming older than a given age is a clock-fired applicability event handled by the dated-binding machinery.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Composition, projection, and offline operation"
-    type: proposed
 language_code: eng

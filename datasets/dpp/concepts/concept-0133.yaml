@@ -15,9 +15,4 @@ notes:
     Measurement validity becomes load-bearing: sensor calibration, uncertainty of self-reported values and registered units; health status is a derived verdict.
   - >-
     Profiles declare, per data element, the required truth mode — attest-sampled, self-committed, or both with precedence.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Passive twin → active twin: the paradigm axis"
-    type: proposed
 language_code: eng

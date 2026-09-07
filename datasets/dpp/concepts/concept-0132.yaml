@@ -13,9 +13,4 @@ notes:
     Corresponds to capability classes S0 (silent, testimony-only) and S1 (passive authentication).
   - >-
     Trust rides entirely on attestor authority; the twin is testimonial by default and sensorial by exception.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Passive twin → active twin: the paradigm axis"
-    type: proposed
 language_code: eng

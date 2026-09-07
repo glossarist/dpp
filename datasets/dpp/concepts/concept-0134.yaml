@@ -11,9 +11,4 @@ definition: >-
 notes:
   - >-
     Custody links are social and control edges, orthogonal to structural composition: ownership changes while composition stays fixed.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Composition, projection, and offline operation"
-    type: proposed
 language_code: eng

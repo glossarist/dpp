@@ -34,13 +34,8 @@ module UnidppGlossarist
     # editorial variances and definitional conflicts still render on the
     # concept page.
     SOURCE_TYPE_MAP = {
-      "authoritative"             => "authoritative",
-      "authoritatives-equivalent" => "authoritative",
-      "conflicting"               => "authoritative",
-      "adopted"                   => "authoritative",
-      "adapted"                   => "authoritative",
-      "lineage"                   => "lineage",
-      "proposed"                  => "lineage",
+      "authoritative" => "authoritative",
+      "lineage"       => "lineage",
     }.freeze
 
     DESCRIPTION = <<~DESC.chomp.freeze
@@ -120,7 +115,7 @@ module UnidppGlossarist
           definition: [Glossarist::V3::DetailedDefinition.new(content: concept.definition)],
           notes: Array(concept.notes).map { |n| Glossarist::V3::DetailedDefinition.new(content: n) },
           examples: Array(concept.examples).map { |e| Glossarist::V3::DetailedDefinition.new(content: e) },
-          sources: concept.sources.map { |s| build_source(s) },
+          sources: Array(concept.sources).map { |s| build_source(s) },
         },
       ).tap { |lc| lc.id = "#{concept.termid}-eng" }
     end
@@ -136,6 +131,7 @@ module UnidppGlossarist
     def build_source(source)
       Glossarist::V3::ConceptSource.new(
         type: SOURCE_TYPE_MAP.fetch(source.type, "authoritative"),
+        status: source.status,
         origin: Glossarist::V3::Citation.new(
           ref: Glossarist::Citation::Ref.new(
             source: source.ref,

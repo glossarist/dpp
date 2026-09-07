@@ -18,7 +18,8 @@ sources:
     type: authoritative
   - origin:
       ref: "IIC Vocabulary IIC:IIVOC:V2.3:20201025"
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Adapted: “an asset, process, or system” was changed to “an asset”.
 language_code: eng

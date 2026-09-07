@@ -13,39 +13,43 @@ module UnidppGlossarist
     end
   end
 
-  # Citation of a concept to its sources, in the exemplar shape:
+  # Citation of a concept to its sources, following the Glossarist
+  # concept-model schema (glossarist-ruby config.yml — the authority):
   #   origin: { ref: <document>, clause: <clause> }
-  #   type: <source type>
-  #   modification: <text>          # required when type is conflicting
+  #   type: authoritative | lineage
+  #   status: identical | similar | modified | restyle | context_added |
+  #           generalisation | specialisation | unspecified | related |
+  #           not_equal
+  #   modification: <text>   # required when the relation changed the
+  #                          # definition (e.g. status not_equal, modified)
   #
-  # Dataset-local source-type vocabulary:
-  #   authoritative           — verbatim definition in the harvesting document
-  #   authoritatives-equivalent — equivalent modulo annotated editorial variance
-  #   conflicting             — the document disagrees (definitional conflict;
-  #                             requires a modification recording the variance)
-  #   lineage                 — document-lineage pointer (no clause asserted)
-  #   adopted / adapted       — upstream standard cited inside a harvesting
-  #                             document (adapted carries the modification)
-  #   proposed                — UniDPP-proposed framework term (not yet in any
-  #                             published standard)
+  # `not_equal` is how a definitional conflict is recorded against an
+  # authoritative definition. A concept with no sources at all is one we
+  # author ourselves — that is valid and needs no citation.
   class ConceptSource < Lutaml::Model::Serializable
-    SOURCE_TYPES = %w[
-      authoritative
-      authoritatives-equivalent
-      conflicting
-      lineage
-      adopted
-      adapted
-      proposed
+    SOURCE_TYPES = %w[authoritative lineage].freeze
+    STATUSES = %w[
+      identical
+      similar
+      modified
+      restyle
+      context_added
+      generalisation
+      specialisation
+      unspecified
+      related
+      not_equal
     ].freeze
 
     attribute :origin, SourceOrigin
     attribute :type, :string, values: SOURCE_TYPES
+    attribute :status, :string, values: STATUSES
     attribute :modification, :string
 
     yaml do
       map "origin", to: :origin
       map "type", to: :type
+      map "status", to: :status
       map "modification", to: :modification
     end
 
@@ -57,9 +61,9 @@ module UnidppGlossarist
       origin&.clause
     end
 
-    # Conflicting citations must record what the conflict is.
+    # Relations that alter the definition must record the variance.
     def modification_required?
-      type == "conflicting"
+      %w[modified restyle context_added not_equal].include?(status)
     end
   end
 end

@@ -10,7 +10,7 @@ definition: >-
   manufacturer, authorized representative, importer, distributor, dealer or fulfilment service provider that places the product on the market
 notes:
   - >-
-    Harmonization note (UniDPP): EN 18221:2026 defines “economic operator” without the placing-on-the-market qualifier; see concept dpp-0033.
+    EN 18221:2026 defines “economic operator” without the placing-on-the-market qualifier; see concept dpp-0033.
 sources:
   - origin:
       ref: "EN 18219:2026"
@@ -19,7 +19,8 @@ sources:
   - origin:
       ref: "EN 18220:2026"
       clause: "3.7"
-    type: authoritatives-equivalent
+    type: authoritative
+    status: similar
     modification: >-
       The source prints “places the product onto the market”; the definition is equivalent.
 language_code: eng

@@ -13,9 +13,4 @@ notes:
     The manufacturer receives aggregates or nothing; there is no traversal-push enumeration of the installed base.
   - >-
     One of the mechanisms by which enumeration resistance (concept dpp-0139) is maintained: recall propagation still notifies custodians transitively, but through local predicate evaluation rather than central construction of the recall set.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Visibility, blind edges, and enumeration resistance"
-    type: proposed
 language_code: eng

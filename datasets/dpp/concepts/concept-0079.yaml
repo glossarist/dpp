@@ -18,5 +18,6 @@ sources:
     type: authoritative
   - origin:
       ref: ISO/IEC 27031
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

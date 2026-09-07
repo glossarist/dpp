@@ -30,7 +30,8 @@ sources:
     type: authoritative
   - origin:
       ref: ISO/IEC Guide 77-2; Glossary Industrie 4.0
-    type: adapted
+    type: authoritative
+    status: modified
     modification: >-
       Note 7 removed.
 language_code: eng

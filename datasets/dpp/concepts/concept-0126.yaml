@@ -15,9 +15,4 @@ notes:
     Notarized snapshots support as-of queries, which answer what was legally true at a given time.
   - >-
     Any conforming twin can emit the view; the projection is defined representation-neutrally.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Composition, projection, and offline operation"
-    type: proposed
 language_code: eng

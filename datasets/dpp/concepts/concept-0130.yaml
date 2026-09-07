@@ -13,9 +13,4 @@ notes:
     Only accredited actors may issue derived passports for regulated claims (the notified-actor pattern of EN 18239).
   - >-
     Children of a split carry a derived-from reference and quantity carve-outs, with the sum of children not exceeding the parent (remainder semantics).
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Semantic exchange, stamps, and the transformation algebra"
-    type: proposed
 language_code: eng

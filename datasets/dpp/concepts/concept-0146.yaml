@@ -15,9 +15,4 @@ notes:
     Transformation events hash-link their inputs by as-of state hash (concept dpp-0129), and profile-version bindings recorded as lifecycle events make manifest history as-of-reconstructable, answering questions such as whether a product was compliant when sold.
   - >-
     Mirrors and caches are always as-of stamped; the projection (concept dpp-0126) is computed from the record, so as-of queries are reproducible.
-sources:
-  - origin:
-      ref: UniDPP PLAN (2026-09)
-      clause: "Composition, projection, and offline operation"
-    type: proposed
 language_code: eng

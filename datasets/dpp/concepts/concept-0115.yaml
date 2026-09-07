@@ -15,5 +15,6 @@ sources:
     type: authoritative
   - origin:
       ref: "IEC 63278-1:2023"
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

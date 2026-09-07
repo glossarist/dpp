@@ -15,5 +15,6 @@ sources:
     type: authoritative
   - origin:
       ref: UNECE Recommendation No. 46
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng

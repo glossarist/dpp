@@ -21,5 +21,6 @@ sources:
     type: authoritative
   - origin:
       ref: Glossary Industrie 4.0
-    type: adopted
+    type: authoritative
+    status: identical
 language_code: eng
