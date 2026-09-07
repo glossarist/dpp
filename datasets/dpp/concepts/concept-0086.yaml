@@ -8,17 +8,22 @@ terms:
     designation: interoperability
 definition: >-
   ability of two or more systems or applications to exchange information and to mutually use the information that has been exchanged
-notes:
-  - >-
-    EN 18223:2026 defines “interoperability” from ISO 18435-1:2009 with a different formulation; see concept dpp-0087. Both variants are candidates for harmonization in the proposed ISO 25534-1 Part 1 (Vocabulary).
 sources:
-  - origin:
-      ref: "EN 18219:2026"
-      clause: "3.1.7"
-    type: authoritative
   - origin:
       ref: "ISO/IEC 22123-1:2023"
       clause: "3.6.1"
     type: authoritative
     status: identical
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.7"
+    type: authoritative
+    status: identical
+  - origin:
+      ref: "EN 18223:2026"
+      clause: "3.1"
+    type: authoritative
+    status: modified
+    modification: >-
+      EN 18223:2026 adopts the ISO 18435-1:2009 3.12 formulation: “capability of two or more entities to exchange items in accordance with a set of rules and mechanisms implemented by an interface in each entity, in order to perform their specified tasks”.
 language_code: eng

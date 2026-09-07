@@ -7,26 +7,35 @@ terms:
     normative_status: preferred
     designation: unique identifier
 definition: >-
-  string of characters that is required to be unique among all identifiers used for all objects for a specific purpose
+  identifier which is guaranteed to be unique among all identifiers used for those objects and for a specific purpose
 notes:
   - >-
     A unique identifier refers to unique product identifier (3.1.25), unique economic operator identifier (3.1.22), and unique facility identifier (3.1.23).
   - >-
-    CWA 18291:2025 defines “Unique Identifier” as an identifier which is guaranteed to be unique; see concept dpp-0007.
+    For more information, see ISO/IEC 15459-1.
 sources:
-  - origin:
-      ref: "EN 18219:2026"
-      clause: "3.1.24"
-    type: authoritative
-  - origin:
-      ref: "EN 18220:2026"
-      clause: "3.18"
-    type: authoritative
   - origin:
       ref: "ISO 29404:2015"
       clause: "3.26"
     type: authoritative
+    status: identical
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.3"
+    type: authoritative
+    status: identical
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.24"
+    type: authoritative
     status: modified
     modification: >-
-      EN 18219:2026 modification: Note 1 to entry removed and a new Note 1 to entry added. EN 18220:2026 modification: “identifier” replaced by “string of characters”, Note 1 to entry removed and a new Note 1 to entry added.
+      EN 18219:2026 replaces “identifier” with “string of characters that is required to be unique among all identifiers used for all objects for a specific purpose”; Note 1 to entry removed and a new Note 1 to entry added.
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.18"
+    type: authoritative
+    status: modified
+    modification: >-
+      EN 18220:2026 replaces “identifier” with “string of characters that is required to be unique among all identifiers used for all objects for a specific purpose”; Note 1 to entry removed and a new Note 1 to entry added.
 language_code: eng

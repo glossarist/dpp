@@ -7,20 +7,25 @@ terms:
     normative_status: preferred
     designation: economic operator
 definition: >-
-  manufacturer, authorized representative, importer, distributor, dealer or fulfilment service provider that places the product on the market
-notes:
-  - >-
-    EN 18221:2026 defines “economic operator” without the placing-on-the-market qualifier; see concept dpp-0033.
+  manufacturer, authorized representative, importer, distributor, dealer or fulfilment service provider
 sources:
+  - origin:
+      ref: "EN 18221:2026"
+      clause: "3.1"
+    type: authoritative
+    status: identical
   - origin:
       ref: "EN 18219:2026"
       clause: "3.1.5"
     type: authoritative
+    status: modified
+    modification: >-
+      EN 18219:2026 adds the qualifier “that places the product on the market”.
   - origin:
       ref: "EN 18220:2026"
       clause: "3.7"
     type: authoritative
-    status: similar
+    status: modified
     modification: >-
-      The source prints “places the product onto the market”; the definition is equivalent.
+      EN 18220:2026 adds the qualifier “that places the product onto the market” (equivalent formulation).
 language_code: eng
