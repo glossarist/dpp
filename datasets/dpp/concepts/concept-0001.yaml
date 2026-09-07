@@ -10,45 +10,61 @@ terms:
     normative_status: preferred
     designation: DPP
 definition: >-
-  digital record of product characteristics throughout its life cycle
+  a concept or technology which enables sharing of product related information that is essential for product sustainability and circularity, including those specified in regulations, across all relevant economic actors
 notes:
+  - >-
+    Authoritative definition per ISO/AWI 25534-1:2026 (working draft, 2026-09-05) §3.1.
   - >-
     Example characteristics include environmental sustainability, environmental impact, and recyclability.
   - >-
-    Harmonization note (UniDPP): the variant of this definition extended by accessibility via electronic means through a data carrier is recorded under concept dpp-0004.
+    Definitional conflict (UniDPP): the EN 182xx series (18216, 18221, 18222, 18223, 18239, 18246) define DPP as a "digital record of product characteristics throughout its life cycle" — differing in noun (concept/technology vs record) and in stated scope (across relevant economic actors vs throughout the life cycle). The conflict is recorded here for harmonization under the proposed ISO 25534-1 Part 1 (Vocabulary).
+  - >-
+    Definitional variant (UniDPP): EN 18219:2026 (§3.1.3) and EN 18220:2026 (§3.6) extend the EN-family definition with "accessible via electronic means through a data carrier" — a functional statement of the carrier subset of the ISO concept.
 sources:
-  - origin:
-      ref: "EN 18223:2026"
-      clause: "3.4"
-    type: authoritative
-  - origin:
-      ref: "EN 18239 (prEN 18239:2025)"
-      clause: "3.9"
-    type: authoritatives-equivalent
-    modification: >-
-      The source prints “environment sustainability” in the note; the definition is equivalent.
-  - origin:
-      ref: "EN 18216:2026"
-      clause: "3.7"
-    type: authoritatives-equivalent
-    modification: >-
-      The source prints “lifecycle” as one word; the definition is equivalent.
-  - origin:
-      ref: "EN 18221:2026"
-      clause: "3.2"
-    type: authoritative
-  - origin:
-      ref: "EN 18222:2026"
-      clause: "3.2"
-    type: authoritative
-  - origin:
-      ref: "EN 18246 (prEN 18246:2025)"
-      clause: "3.2"
-    type: authoritative
   - origin:
       ref: ISO/AWI 25534-1 (2026-09-05 draft)
       clause: "3.1"
+    type: authoritative
+  - origin:
+      ref: "EN 18223:2026"
+      clause: "3.4"
     type: conflicting
     modification: >-
-      The ISO working draft defines DPP as “a concept or technology which enables sharing of product related information”; this dataset records the definitional conflict for harmonization under the proposed Part 1 (Vocabulary).
+      The EN family treats DPP as a "digital record of product characteristics throughout its life cycle" — noun (record) and scope (life cycle) differ from the ISO concept/technology definition.
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.7"
+    type: conflicting
+    modification: >-
+      The source prints "lifecycle" as one word; the definitional conflict is unchanged.
+  - origin:
+      ref: "EN 18221:2026"
+      clause: "3.2"
+    type: conflicting
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.2"
+    type: conflicting
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.9"
+    type: conflicting
+    modification: >-
+      The source prints "environment sustainability" in the note; the definitional conflict is unchanged.
+  - origin:
+      ref: "EN 18246 (prEN 18246:2025)"
+      clause: "3.2"
+    type: conflicting
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.3"
+    type: conflicting
+    modification: >-
+      The EN-family long form: "digital record of product characteristics throughout its life cycle that is accessible via electronic means through a data carrier" — adds carrier-access qualifier.
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.6"
+    type: conflicting
+    modification: >-
+      The EN-family long form (same qualifier as EN 18219).
 language_code: eng
