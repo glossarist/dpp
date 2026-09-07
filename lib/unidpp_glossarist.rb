@@ -5,7 +5,7 @@ require "glossarist"
 
 # UniDPP glossarist dataset pipeline — local-YAML edition of the
 # glossarist/cie-eilv architecture (no HTTP client: the corpus is
-# hand-curated from converted standards held in ~/src/isoiecjtc5).
+# hand-curated from converted EN, CWA, AWI and IDTA standards).
 module UnidppGlossarist
   autoload :Version,         "unidpp_glossarist/version"
   autoload :Paths,           "unidpp_glossarist/paths"
