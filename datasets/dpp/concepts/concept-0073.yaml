@@ -1,0 +1,25 @@
+---
+termid: dpp-0073
+term: data integrity
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: data integrity
+definition: >-
+  property that data has not been altered or destroyed in an unauthorised manner
+notes:
+  - >-
+    In the context of secure communication, data integrity ensures that data transmitted between parties remains unaltered and intact from the moment it leaves the sender to the moment it reaches the receiver. This means that the data has not been tampered with, modified, or corrupted during transmission – whether accidentally or through malicious actions.
+sources:
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.5"
+    type: authoritative
+  - origin:
+      ref: "ISO 7498-2:1989"
+      clause: "3.3.21"
+    type: adapted
+    modification: >-
+      Note to entry added.
+language_code: eng

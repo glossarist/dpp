@@ -1,0 +1,22 @@
+---
+termid: dpp-0060
+term: product
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: product
+definition: >-
+  any physical good that is placed on the market (3.1.14) or put into service (3.1.17)
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.16"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.14"
+    type: authoritatives-equivalent
+    modification: >-
+      Internal cross-reference decorations omitted; the definition is equivalent.
+language_code: eng

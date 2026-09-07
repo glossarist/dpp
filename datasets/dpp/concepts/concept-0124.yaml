@@ -1,0 +1,23 @@
+---
+termid: dpp-0124
+term: profile
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: profile
+definition: >-
+  registered, versioned object that binds a set of data points, transforms, cryptographic suites, trust requirements, access policies, presentation requirements and a trigger predicate to the neutral core passport, constraining and transforming — but never redefining — the single definition of each data point
+notes:
+  - >-
+    Composition is three-axial: jurisdiction × sector × characteristic.
+  - >-
+    Each profile is a projection function, view(twinState, profile, actor), whose projection may transform and not merely select.
+  - >-
+    Profiles constrain and transform; inter-profile disagreement is expected and auditable, while intra-class contradiction is an integrity incident (single definition, many constraints).
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Profiles and jurisdiction (stream 11)"
+    type: proposed
+language_code: eng

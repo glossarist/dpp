@@ -1,0 +1,21 @@
+---
+termid: dpp-0144
+term: harvested part
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: harvested part
+definition: >-
+  component recovered from an installation (concept dpp-0142) in the harvestable state of the recoverability spectrum (concept dpp-0143), which continues to carry its own identity, harvested status and the parent history accumulated during installation
+notes:
+  - >-
+    Installation history is value-relevant provenance: a harvested battery sold standalone carries its service interval and removal reason, and the used-parts market runs on this.
+  - >-
+    A harvested part is second-hand-once-removed: no longer sellable as new, with warranty scope and service economics that rode the parent during installation.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "The passport relationship algebra (association / derivation / installation / membership)"
+    type: proposed
+language_code: eng

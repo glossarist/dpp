@@ -1,0 +1,16 @@
+---
+termid: dpp-0026
+term: two-dimensional symbol
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: two-dimensional symbol
+definition: >-
+  code representing data in machine-readable form by a collection of polygonal or circular cells in a regular pattern which are read optically by scanning
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.17"
+    type: authoritative
+language_code: eng

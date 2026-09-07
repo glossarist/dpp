@@ -1,0 +1,16 @@
+---
+termid: dpp-0039
+term: notified actor
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: notified actor
+definition: >-
+  organization or individual entitled by an authorized accrediting body or authority, that fulfils a role in the DPP lifecycle
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.8"
+    type: authoritative
+language_code: eng

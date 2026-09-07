@@ -1,0 +1,22 @@
+---
+termid: dpp-0112
+term: qualifier
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: qualifier
+definition: >-
+  well-defined element associated with a property instance or SubmodelElement, restricting the value statement to a certain period of time or use case
+notes:
+  - >-
+    Qualifiers can have associated values.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.19"
+    type: authoritative
+  - origin:
+      ref: IEC 62569-1
+    type: adopted
+language_code: eng

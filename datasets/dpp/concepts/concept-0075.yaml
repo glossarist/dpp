@@ -1,0 +1,19 @@
+---
+termid: dpp-0075
+term: system resilience
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: system resilience
+definition: >-
+  ability to recover from security compromises or attacks
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: "ISO/IEC 29180:2012"
+    type: adopted
+language_code: eng

@@ -1,0 +1,21 @@
+---
+termid: dpp-0137
+term: escrowed disclosure
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: escrowed disclosure
+definition: >-
+  edge visibility arrangement in which information concealed by a blind edge (concept dpp-0136) is deposited with a threshold trustee and released only through a disclosure ceremony — court, regulator or consent
+notes:
+  - >-
+    The installation schema records escrow as none or trustee, with declared audiences.
+  - >-
+    An escrow envelope under a threshold trustee may optionally accompany a proof of binding (concept dpp-0138), preserving verifiability while full disclosure remains ceremonial.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Visibility, blind edges, and enumeration resistance"
+    type: proposed
+language_code: eng

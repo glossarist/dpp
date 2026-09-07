@@ -1,0 +1,20 @@
+---
+termid: dpp-0095
+term: data exchange
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: data exchange
+definition: >-
+  storing, accessing, transferring, and archiving of data
+sources:
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: ISO 15531-43
+      clause: "3.1.5"
+    type: adopted
+language_code: eng

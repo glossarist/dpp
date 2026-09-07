@@ -1,0 +1,16 @@
+---
+termid: dpp-0035
+term: main digital product passport service provider
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: main digital product passport service provider
+definition: >-
+  digital product passport service provider (3.3) that is hosting the digital product passport (3.2) on behalf of the economic operator (3.1) if the economic operator chooses not to host the digital product passport themselves
+sources:
+  - origin:
+      ref: "EN 18221:2026"
+      clause: "3.3.1"
+    type: authoritative
+language_code: eng

@@ -1,0 +1,23 @@
+---
+termid: dpp-0008
+term: digital identifier
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: digital identifier
+  - type: expression
+    normative_status: admitted
+    designation: identifier
+definition: >-
+  sequence of characters associated with digital, non-digital, or abstract entities, such as books, images, reports, metadata records or events
+sources:
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.1"
+    type: authoritative
+  - origin:
+      ref: "ISO 24619:2011"
+      clause: "3.2.1"
+    type: adopted
+language_code: eng

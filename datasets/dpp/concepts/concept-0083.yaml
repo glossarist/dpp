@@ -1,0 +1,20 @@
+---
+termid: dpp-0083
+term: state-of-the-art
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: state-of-the-art
+definition: >-
+  developed stage of technical capability at a given time as regards products, processes and services, based on the relevant consolidated findings of science, technology and experience
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.21"
+    type: authoritative
+  - origin:
+      ref: "ISO/IEC Guide 2:2004"
+      clause: "1.4"
+    type: adopted
+language_code: eng

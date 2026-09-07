@@ -1,0 +1,16 @@
+---
+termid: dpp-0011
+term: domain
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: domain
+definition: >-
+  specified area of knowledge, application, or activity within which a unique identifier is used
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.4"
+    type: authoritative
+language_code: eng

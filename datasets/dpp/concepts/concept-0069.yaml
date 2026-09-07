@@ -1,0 +1,19 @@
+---
+termid: dpp-0069
+term: traceability system
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: traceability system
+definition: >-
+  practical system of processes, procedures and information exchanges that implements traceability
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.30"
+    type: authoritative
+  - origin:
+      ref: UNECE Recommendation No. 46
+    type: adopted
+language_code: eng

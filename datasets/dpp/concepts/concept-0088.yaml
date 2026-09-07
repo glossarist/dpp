@@ -1,0 +1,20 @@
+---
+termid: dpp-0088
+term: semantic interoperability
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: semantic interoperability
+definition: >-
+  ability for data shared by systems to be understood at the level of fully defined domain concepts
+sources:
+  - origin:
+      ref: "EN 18223:2026"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: "ISO 18308:2011"
+      clause: "3.45"
+    type: adopted
+language_code: eng

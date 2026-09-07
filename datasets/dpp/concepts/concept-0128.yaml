@@ -1,0 +1,23 @@
+---
+termid: dpp-0128
+term: stamp
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: stamp
+definition: >-
+  lens-scoped attestation consisting of an attester signature over the subject, the subject state commitment, the lens identity and version, the mode (live or snapshot), a verdict with coverage report, and log-anchored time
+notes:
+  - >-
+    Stamps accrete append-only and are valid under the stamper's lens regardless of the issuer's.
+  - >-
+    Jurisdiction stamps on a foreign-issued passport correspond to visas; entry and exit stamps correspond to verifier custody events.
+  - >-
+    Stamps may carry quantity context, inherited by downstream transformations.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Semantic exchange, stamps, and the transformation algebra"
+    type: proposed
+language_code: eng

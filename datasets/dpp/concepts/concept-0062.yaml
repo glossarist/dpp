@@ -1,0 +1,16 @@
+---
+termid: dpp-0062
+term: put into service
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: put into service
+definition: >-
+  first use, for its intended purpose, of a product
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.17"
+    type: authoritative
+language_code: eng

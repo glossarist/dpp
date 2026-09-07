@@ -1,0 +1,16 @@
+---
+termid: dpp-0077
+term: cyber resilience
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: cyber resilience
+definition: >-
+  ability to maintain business continuity despite adverse conditions, attacks, or compromises on critical data flow and related information systems
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.4"
+    type: authoritative
+language_code: eng

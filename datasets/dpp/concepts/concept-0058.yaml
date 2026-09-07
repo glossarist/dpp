@@ -1,0 +1,16 @@
+---
+termid: dpp-0058
+term: sustainability management platform
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: sustainability management platform
+definition: >-
+  platform dedicated to sustainability data collection, management and reporting
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.7"
+    type: authoritative
+language_code: eng

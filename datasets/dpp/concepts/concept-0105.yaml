@@ -1,0 +1,28 @@
+---
+termid: dpp-0105
+term: digital representation
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: digital representation
+definition: >-
+  information and services representing an entity from a given viewpoint
+examples:
+  - >-
+    Examples of information are properties (e.g. maximum temperature), actual parameters (e.g. actual velocity), events (e.g. notification of status change), schematics (electrical), and visualization information (2D and 3D drawings).
+  - >-
+    Examples of services are asset services (for example providing the history of the configuration data or providing the actual velocity) and asset related services (for example providing a simulation).
+  - >-
+    Examples of viewpoints are mechanical, electrical, or commercial characteristics.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.11"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023"
+    type: adapted
+    modification: >-
+      Editorial changes.
+language_code: eng

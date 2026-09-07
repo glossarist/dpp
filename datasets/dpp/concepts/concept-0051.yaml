@@ -1,0 +1,16 @@
+---
+termid: dpp-0051
+term: retailer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: retailer
+definition: >-
+  company or company function that sells garments to the Consumer. It is a client of Apparel Producer, Knitwear Producer, and Yarn Producer
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.17"
+    type: authoritative
+language_code: eng

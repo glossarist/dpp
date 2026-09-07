@@ -1,0 +1,19 @@
+---
+termid: dpp-0090
+term: application programming interface
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: application programming interface
+  - type: abbreviation
+    normative_status: preferred
+    designation: API
+definition: >-
+  set of methods (3.3) provided by an application component for use by other application components
+sources:
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.1"
+    type: authoritative
+language_code: eng

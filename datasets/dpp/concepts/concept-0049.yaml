@@ -1,0 +1,16 @@
+---
+termid: dpp-0049
+term: supplier
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: supplier
+definition: >-
+  company or company function that produces non final products (accessories, fabrics, yarns…); its industrial process has in input materials and in output components for the business customers
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.15"
+    type: authoritative
+language_code: eng

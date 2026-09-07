@@ -1,0 +1,22 @@
+---
+termid: dpp-0079
+term: RTO
+section: trust-and-verification
+terms:
+  - type: abbreviation
+    normative_status: preferred
+    designation: RTO
+  - type: expression
+    normative_status: admitted
+    designation: Recovery Time Objective
+definition: >-
+  period of time within which minimum levels of services and/or products and the supporting systems, applications, or functions must be recovered after a disruption has occurred
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.6"
+    type: authoritative
+  - origin:
+      ref: ISO/IEC 27031
+    type: adopted
+language_code: eng

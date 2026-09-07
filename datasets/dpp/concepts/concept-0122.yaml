@@ -1,0 +1,19 @@
+---
+termid: dpp-0122
+term: variable
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: variable
+definition: >-
+  software entity that may take different values, one at a time
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.29"
+    type: authoritative
+  - origin:
+      ref: IEC 61499-1
+    type: adopted
+language_code: eng

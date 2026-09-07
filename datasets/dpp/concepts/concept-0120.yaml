@@ -1,0 +1,20 @@
+---
+termid: dpp-0120
+term: type
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: type
+definition: >-
+  hardware or software element which specifies the common attributes shared by all instances of the type
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.27"
+    type: authoritative
+  - origin:
+      ref: "IEC TR 62390:2005-01"
+      clause: "3.1.25"
+    type: adopted
+language_code: eng

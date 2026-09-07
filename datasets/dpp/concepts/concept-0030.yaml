@@ -1,0 +1,20 @@
+---
+termid: dpp-0030
+term: model
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: model
+definition: >-
+  version of a product of which all units share the same technical characteristics and the same model identifier
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.11"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.10"
+    type: authoritative
+language_code: eng

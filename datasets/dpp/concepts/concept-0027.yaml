@@ -1,0 +1,20 @@
+---
+termid: dpp-0027
+term: X dimension
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: X dimension
+definition: >-
+  specified width of the narrow in a bar code symbol or the specified width of a single element in a two-dimensional symbol
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.19"
+    type: authoritative
+  - origin:
+      ref: ISO/IEC 19762
+      clause: "3.2.1.10"
+    type: adopted
+language_code: eng

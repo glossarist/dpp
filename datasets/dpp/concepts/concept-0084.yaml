@@ -1,0 +1,19 @@
+---
+termid: dpp-0084
+term: access control
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: access control
+definition: >-
+  protection of system resources against unauthorized access; a process by which use of system resources is regulated according to a security policy and is permitted by only authorized entities (users, programs, processes, or other systems) according to that policy
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.1"
+    type: authoritative
+  - origin:
+      ref: IEC TS 62443-1-1
+    type: adopted
+language_code: eng

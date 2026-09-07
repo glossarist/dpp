@@ -1,0 +1,16 @@
+---
+termid: dpp-0016
+term: resolver
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: resolver
+definition: >-
+  system or service that performs resolution (3.1.18)
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.19"
+    type: authoritative
+language_code: eng

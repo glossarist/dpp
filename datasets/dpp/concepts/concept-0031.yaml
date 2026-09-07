@@ -1,0 +1,25 @@
+---
+termid: dpp-0031
+term: identifier
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: identifier
+  - type: abbreviation
+    normative_status: preferred
+    designation: ID
+definition: >-
+  identity information that unambiguously distinguishes one entity from another one in a given domain
+notes:
+  - >-
+    There are specific identifiers, e.g. UUID Universal unique identifier, IEC 15418 (GS1).
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.14"
+    type: authoritative
+  - origin:
+      ref: Glossary Industrie 4.0
+    type: adopted
+language_code: eng

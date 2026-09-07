@@ -1,0 +1,31 @@
+---
+termid: dpp-0097
+term: asset
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: asset
+definition: >-
+  entity owned by or under the custodial duties of an organization, which has either a perceived or actual value to the organization
+notes:
+  - >-
+    An asset can be single entity, a collection of entities, an assembly of entities or a composition of entities.
+examples:
+  - >-
+    Examples for physical entities are equipment, raw material, parts components and pieces, supplies, consumables, physical products, and waste.
+  - >-
+    Software is an example of a digital asset.
+  - >-
+    A software license is an example of an intangible asset.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.3"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023"
+    type: adapted
+    modification: >-
+      Editorial changes.
+language_code: eng

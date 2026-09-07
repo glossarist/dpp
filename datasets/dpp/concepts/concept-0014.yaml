@@ -1,0 +1,16 @@
+---
+termid: dpp-0014
+term: preservation
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: preservation
+definition: >-
+  activity of ensuring that a unique identifier and its denotation remain stable, valid, and retrievable for as long as required
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.15"
+    type: authoritative
+language_code: eng

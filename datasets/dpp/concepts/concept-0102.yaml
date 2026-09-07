@@ -1,0 +1,19 @@
+---
+termid: dpp-0102
+term: coded value
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: coded value
+definition: >-
+  value that can be looked up in a dictionary and can be translated
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.8"
+    type: authoritative
+  - origin:
+      ref: ECLASS
+    type: adopted
+language_code: eng

@@ -1,0 +1,23 @@
+---
+termid: dpp-0078
+term: RPO
+section: trust-and-verification
+terms:
+  - type: abbreviation
+    normative_status: preferred
+    designation: RPO
+  - type: expression
+    normative_status: admitted
+    designation: recovery point objective
+definition: >-
+  point in time to which data must be recovered after a disruption has occurred
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.5"
+    type: authoritative
+  - origin:
+      ref: ISO/IEC 27031
+      clause: "3.12"
+    type: adopted
+language_code: eng

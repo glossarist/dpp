@@ -1,0 +1,19 @@
+---
+termid: dpp-0019
+term: unique registration identifier
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: unique registration identifier
+definition: >-
+  identifier returned after uploading the unique identifiers and any other data required to the DPP registry
+examples:
+  - >-
+    Unique identifiers can be unique product identifier, unique facility identifier, unique operator identifier of the economic operator etc.
+sources:
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.6"
+    type: authoritative
+language_code: eng

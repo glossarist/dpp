@@ -1,0 +1,16 @@
+---
+termid: dpp-0057
+term: traceability platform
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: traceability platform
+definition: >-
+  platform dedicated to traceability services
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.6"
+    type: authoritative
+language_code: eng

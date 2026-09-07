@@ -1,0 +1,22 @@
+---
+termid: dpp-0029
+term: item
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: item
+definition: >-
+  single unit of a model (3.1.11)
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.9"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.8"
+    type: authoritatives-equivalent
+    modification: >-
+      Internal cross-reference decoration differs (“term 3.10”); the definition is equivalent.
+language_code: eng

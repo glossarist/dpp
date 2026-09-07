@@ -1,0 +1,19 @@
+---
+termid: dpp-0098
+term: attribute
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: attribute
+definition: >-
+  data element of a property, a relation, or a class in information technology
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.4"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023; ISO/IEC Guide 77-2; ISO/IEC 27460; IEC 61360"
+    type: adopted
+language_code: eng

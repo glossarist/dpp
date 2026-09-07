@@ -1,0 +1,23 @@
+---
+termid: dpp-0136
+term: blind edge
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: blind edge
+definition: >-
+  edge on a typed passport relationship whose existence and endpoints are concealed from all observers, so that a child-to-parent reference does not reveal where a thing is — a household or a site
+notes:
+  - >-
+    Edge visibility classes — public, restricted (role-qualified), blind and escrowed — are declared on every relationship; the installation schema (concept dpp-0142) carries visibility as an edge class with escrow arrangement (concept dpp-0137) and audiences.
+  - >-
+    Blind is the default for consumer installations, because even the object-to-household linkage is personal data requiring a GDPR or PIPL legal basis per profile.
+  - >-
+    Rationale: a traversable graph with entitled upstream observers is surveillance infrastructure; post-sale visibility into instance state is owner-push or authority-based, never maker-pull.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Visibility, blind edges, and enumeration resistance"
+    type: proposed
+language_code: eng

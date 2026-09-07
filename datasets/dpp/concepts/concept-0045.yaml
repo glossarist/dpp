@@ -1,0 +1,16 @@
+---
+termid: dpp-0045
+term: seller
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: seller
+definition: >-
+  company or company function that sells a product
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.11"
+    type: authoritative
+language_code: eng

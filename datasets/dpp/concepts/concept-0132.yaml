@@ -1,0 +1,21 @@
+---
+termid: dpp-0132
+term: passive twin
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: passive twin
+definition: >-
+  digital twin reconstructed from point-in-time attestations about the object, sampled when the object visits an attestor, in which truth is episodic and staleness between attestations is unbounded and undetectable
+notes:
+  - >-
+    Corresponds to capability classes S0 (silent, testimony-only) and S1 (passive authentication).
+  - >-
+    Trust rides entirely on attestor authority; the twin is testimonial by default and sensorial by exception.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Passive twin → active twin: the paradigm axis"
+    type: proposed
+language_code: eng

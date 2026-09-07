@@ -1,0 +1,19 @@
+---
+termid: dpp-0066
+term: collection
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: collection
+definition: >-
+  process of gathering and transporting used textile products or waste materials to a sorting facility for further processing such as reuse, repair, remanufacturing, or recycling
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.21"
+    type: authoritative
+  - origin:
+      ref: "ISO 5157:2023"
+    type: adopted
+language_code: eng

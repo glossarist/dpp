@@ -1,0 +1,23 @@
+---
+termid: dpp-0096
+term: application
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: application
+definition: >-
+  software functional element specific to the solution of a problem in industrial-process measurement and control
+notes:
+  - >-
+    An application can be distributed among resources and may communicate with other applications.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.2"
+    type: authoritative
+  - origin:
+      ref: "IEC TR 62390:2005-01"
+      clause: "3.1.2"
+    type: adopted
+language_code: eng

@@ -1,0 +1,27 @@
+---
+termid: dpp-0099
+term: Asset Administration Shell
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: Asset Administration Shell
+  - type: abbreviation
+    normative_status: preferred
+    designation: AAS
+definition: >-
+  standardized digital representation of an asset
+notes:
+  - >-
+    Asset Administration Shell and Administration Shell are used synonymously.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.5"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023"
+    type: adapted
+    modification: >-
+      Note added.
+language_code: eng

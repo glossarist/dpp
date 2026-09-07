@@ -1,0 +1,16 @@
+---
+termid: dpp-0074
+term: secure communication
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: secure communication
+definition: >-
+  mechanism of transmitting data between systems in a way that ensures its confidentiality, integrity and authenticity
+sources:
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.6"
+    type: authoritative
+language_code: eng

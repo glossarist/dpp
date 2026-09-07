@@ -1,0 +1,25 @@
+---
+termid: dpp-0080
+term: object
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: object
+definition: >-
+  entity to which specified requirements apply
+examples:
+  - >-
+    Product, process, service, system, installation, project, data, design, material, claim, person, body or organization, or any combination thereof.
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.12"
+    type: authoritative
+  - origin:
+      ref: "ISO/IEC 17000:2020"
+      clause: "4.2"
+    type: adapted
+    modification: >-
+      The synonym “object of conformity assessment” has been deleted and Note 1 to entry has been deleted.
+language_code: eng

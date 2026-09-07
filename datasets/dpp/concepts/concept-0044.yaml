@@ -1,0 +1,19 @@
+---
+termid: dpp-0044
+term: exporter
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: exporter
+definition: >-
+  name and address of the person who makes, or on whose behalf the "export declaration" is made, and who is the owner of the goods or has similar right of disposal over them at the time when the declaration is accepted
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.10"
+    type: authoritative
+  - origin:
+      ref: "ISO/TS 24533:2012"
+    type: adopted
+language_code: eng

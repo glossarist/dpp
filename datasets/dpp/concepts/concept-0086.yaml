@@ -1,0 +1,23 @@
+---
+termid: dpp-0086
+term: interoperability
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: interoperability
+definition: >-
+  ability of two or more systems or applications to exchange information and to mutually use the information that has been exchanged
+notes:
+  - >-
+    Harmonization note (UniDPP): EN 18223:2026 defines “interoperability” from ISO 18435-1:2009 with a different formulation; see concept dpp-0087. Both variants are candidates for harmonization in the proposed ISO 25534-1 Part 1 (Vocabulary).
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.7"
+    type: authoritative
+  - origin:
+      ref: "ISO/IEC 22123-1:2023"
+      clause: "3.6.1"
+    type: adopted
+language_code: eng

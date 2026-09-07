@@ -1,0 +1,16 @@
+---
+termid: dpp-0061
+term: placed on the market
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: placed on the market
+definition: >-
+  first making available of a product
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.14"
+    type: authoritative
+language_code: eng

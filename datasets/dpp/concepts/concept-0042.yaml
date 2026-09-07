@@ -1,0 +1,16 @@
+---
+termid: dpp-0042
+term: expert
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: expert
+definition: >-
+  expert in charge of performing a study
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.8"
+    type: authoritative
+language_code: eng

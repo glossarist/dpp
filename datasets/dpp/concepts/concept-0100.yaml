@@ -1,0 +1,20 @@
+---
+termid: dpp-0100
+term: class
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: class
+definition: >-
+  description of a set of objects that share the same attributes, operations, methods, relationships, and semantics
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.6"
+    type: authoritative
+  - origin:
+      ref: "IEC TR 62390:2005-01"
+      clause: "3.1.4"
+    type: adopted
+language_code: eng

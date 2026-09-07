@@ -1,0 +1,25 @@
+---
+termid: dpp-0010
+term: identification scheme
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: identification scheme
+  - type: abbreviation
+    normative_status: preferred
+    designation: ID scheme
+definition: >-
+  system for allocating identifiers to objects
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.6"
+    type: authoritative
+  - origin:
+      ref: ISO/IEC 6523-1
+      clause: "3.6"
+    type: adapted
+    modification: >-
+      “registered” removed.
+language_code: eng

@@ -1,0 +1,78 @@
+id: dpp
+domain: www.glossarist.org/dpp
+uri_base: https://www.glossarist.org/dpp
+base_path: /dpp/
+title: UniDPP Terminology
+subtitle: Digital Product Passport — Terminology (UniDPP working dataset)
+description: >-
+  Digital Product Passport vocabulary harvested from EN 18216–18246:2026,
+  CWA 18291:2025 and IDTA 01001-3.2, with proposed UniDPP framework terms;
+  the single source of truth for the proposed ISO 25534-1 Part 1
+  (Vocabulary) draft.
+ui_languages:
+- code: eng
+  label: English
+datasets:
+- id: dpp
+  title: Digital Product Passport — Terminology
+  description: >-
+    Verbatim terminology harvested from the EN 18216/18219/18220/18221/
+    18222/18223/18239/18246 terms-and-definitions clauses, CWA 18291:2025
+    (textile traceability) and IDTA 01001-3.2 (Asset Administration Shell
+    metamodel), plus framework terms proposed by UniDPP and marked as such.
+    Definitional conflicts between documents (e.g. ISO/AWI 25534-1 vs
+    EN 18223 on "digital product passport") are recorded as conflicting
+    source citations with harmonization notes.
+  local_path: datasets/dpp-browser
+  ref: UniDPP working dataset
+  owner: UniDPP
+  color: '#005a5a'
+routing: []
+branding:
+  primary_color: '#005a5a'
+  dark_color: '#003434'
+  fonts:
+    title:
+      family: Raleway
+      source: google
+      category: sans-serif
+      weights:
+      - 600
+      - 700
+    heading:
+      family: Raleway
+      source: google
+      category: sans-serif
+      weights:
+      - 600
+      - 700
+    body:
+      family: Raleway
+      source: google
+      category: sans-serif
+      weights:
+      - 400
+      - 500
+      - 600
+  owner_name: UniDPP
+  owner_url: https://www.glossarist.org
+features:
+  news: false
+  stats: true
+  graph: true
+  about: true
+  search: true
+  powered_by:
+    title: Glossarist
+    url: https://glossarist.org
+defaults:
+  language: eng
+dataset_groups:
+- id: dpp
+  label: Digital Product Passport — Terminology
+  kind: default
+  current: dpp
+  datasets:
+  - dpp
+  color: '#005a5a'
+copyright: UniDPP

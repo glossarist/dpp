@@ -1,0 +1,20 @@
+---
+termid: dpp-0038
+term: actor
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: actor
+definition: >-
+  organization or individual that fulfils a role
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.7"
+    type: authoritative
+  - origin:
+      ref: "ISO 23234:2021"
+      clause: "3.4"
+    type: adopted
+language_code: eng

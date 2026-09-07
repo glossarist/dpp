@@ -1,0 +1,19 @@
+---
+termid: dpp-0012
+term: self-issuing system
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: self-issuing system
+  - type: expression
+    normative_status: admitted
+    designation: decentralized identification scheme
+definition: >-
+  system or mechanism that an organization uses to generate and assign unique identifiers to its objects without the intervention or oversight of an external authority
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.20"
+    type: authoritative
+language_code: eng

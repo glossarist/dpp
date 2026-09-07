@@ -1,0 +1,24 @@
+---
+termid: dpp-0059
+term: life cycle
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: life cycle
+definition: >-
+  consecutive and interlinked stages of a product system, from raw material acquisition or generation from natural resources to final disposal
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.10"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.9"
+    type: authoritative
+  - origin:
+      ref: "ISO 14040:2006"
+      clause: "3.1"
+    type: adopted
+language_code: eng

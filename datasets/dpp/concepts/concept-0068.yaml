@@ -1,0 +1,19 @@
+---
+termid: dpp-0068
+term: traceability
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: traceability
+definition: >-
+  ability to trace the history, application or location of an object in a value chain
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.29"
+    type: authoritative
+  - origin:
+      ref: UNECE Recommendation No. 46
+    type: adopted
+language_code: eng

@@ -1,0 +1,16 @@
+---
+termid: dpp-0018
+term: unique facility identifier
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: unique facility identifier
+definition: >-
+  unique string of characters for the identification of location or building involved in a product's value chain or used by actors involved in a product's value chain
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.23"
+    type: authoritative
+language_code: eng

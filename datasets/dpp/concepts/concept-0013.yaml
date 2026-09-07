@@ -1,0 +1,20 @@
+---
+termid: dpp-0013
+term: persistence
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: persistence
+definition: >-
+  process to keep a unique identifier associated with an identified object throughout its life cycle
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.13"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.12"
+    type: authoritative
+language_code: eng

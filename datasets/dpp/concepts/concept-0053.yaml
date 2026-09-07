@@ -1,0 +1,16 @@
+---
+termid: dpp-0053
+term: sorter
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: sorter
+definition: >-
+  person or a system that categorizes discarded textile materials by their fibre composition, color, and condition to determine their potential for reuse, repair, or recycling
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.19"
+    type: authoritative
+language_code: eng

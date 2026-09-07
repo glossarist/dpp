@@ -1,0 +1,19 @@
+---
+termid: dpp-0117
+term: Submodel template element
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: Submodel template element
+definition: >-
+  element of a Submodel template
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.24"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023"
+    type: adopted
+language_code: eng

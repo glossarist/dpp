@@ -1,0 +1,16 @@
+---
+termid: dpp-0052
+term: apparel producer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: apparel producer
+definition: >-
+  company or company function that organizes manufacturing and material supplying to obtain finished garments from fabrics. It is a client of Fabric Producer and partially of Yarn Producer
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.18"
+    type: authoritative
+language_code: eng

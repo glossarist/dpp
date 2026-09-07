@@ -1,0 +1,19 @@
+---
+termid: dpp-0005
+term: digital product passport id
+section: digital-product-passport
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: digital product passport id
+  - type: abbreviation
+    normative_status: preferred
+    designation: DPP ID
+definition: >-
+  unique identifier of an instance of the digital product passport
+sources:
+  - origin:
+      ref: "EN 18223:2026"
+      clause: "3.5"
+    type: authoritative
+language_code: eng

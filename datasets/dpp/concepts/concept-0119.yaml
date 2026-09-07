@@ -1,0 +1,22 @@
+---
+termid: dpp-0119
+term: template
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: template
+definition: >-
+  specification of the common features of an object in sufficient detail that such object can be instantiated using it
+notes:
+  - >-
+    Object can be anything that has a type.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.26"
+    type: authoritative
+  - origin:
+      ref: ISO/IEC 10746-2
+    type: adopted
+language_code: eng

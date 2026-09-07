@@ -1,0 +1,19 @@
+---
+termid: dpp-0047
+term: buyer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: buyer
+definition: >-
+  individual or entity purchasing goods or services
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.13"
+    type: authoritative
+  - origin:
+      ref: "ISO 24533-2:2022"
+    type: adopted
+language_code: eng

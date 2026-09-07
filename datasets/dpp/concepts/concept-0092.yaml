@@ -1,0 +1,19 @@
+---
+termid: dpp-0092
+term: method
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: method
+definition: >-
+  particular way used to perform a specific action on a resource
+examples:
+  - >-
+    read a DPP
+sources:
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.3"
+    type: authoritative
+language_code: eng

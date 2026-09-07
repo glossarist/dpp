@@ -1,0 +1,31 @@
+---
+termid: dpp-0040
+term: consumer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: consumer
+definition: >-
+  individual member of the general public purchasing or using goods, property or services for private purposes
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.2"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.4"
+    type: authoritative
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.24"
+    type: authoritative
+  - origin:
+      ref: "EN ISO 14025:2010"
+      clause: "3.16"
+    type: adopted
+  - origin:
+      ref: "ISO 14025:2006"
+    type: adopted
+language_code: eng

@@ -1,0 +1,22 @@
+---
+termid: dpp-0082
+term: claim
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: claim
+definition: >-
+  high-level statement about a characteristic of a product, or about a process or an organization associated with that product (traceable asset). A sustainability claim is a claim that covers one or multiple sustainability dimensions (economic, environmental, social)
+notes:
+  - >-
+    In this document “sustainability claims” are referred to as just “claims”.
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.1"
+    type: authoritative
+  - origin:
+      ref: UNECE Recommendation No. 46
+    type: adopted
+language_code: eng

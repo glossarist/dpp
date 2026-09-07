@@ -1,0 +1,19 @@
+---
+termid: dpp-0022
+term: barcode
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: barcode
+definition: >-
+  printed data carrier indicating either a reference to a linear or a 2D matrix
+notes:
+  - >-
+    It excludes RFID data carriers.
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.2"
+    type: authoritative
+language_code: eng

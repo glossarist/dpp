@@ -1,0 +1,19 @@
+---
+termid: dpp-0023
+term: NFC
+section: identity-and-carriers
+terms:
+  - type: abbreviation
+    normative_status: preferred
+    designation: NFC
+  - type: expression
+    normative_status: admitted
+    designation: near field communication
+definition: >-
+  subset of HF passive radio-frequency identification with low range
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.11"
+    type: authoritative
+language_code: eng

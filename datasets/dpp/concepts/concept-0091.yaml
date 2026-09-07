@@ -1,0 +1,19 @@
+---
+termid: dpp-0091
+term: representational state transfer application programming interface
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: representational state transfer application programming interface
+  - type: abbreviation
+    normative_status: preferred
+    designation: REST API
+definition: >-
+  service that allows for interaction with resources via a stateless, client-server architecture, typically using standard HTTP calls like GET, POST, PUT, and DELETE to perform methods (3.3) by an application component on these resources
+sources:
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.1.1"
+    type: authoritative
+language_code: eng

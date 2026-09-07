@@ -1,0 +1,20 @@
+---
+termid: dpp-0072
+term: authentication
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: authentication
+definition: >-
+  verification that a claimed identity is correct
+sources:
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.4"
+    type: authoritative
+  - origin:
+      ref: ISO/IEC/IEEE 8802-1AR
+      clause: "3.2"
+    type: adopted
+language_code: eng

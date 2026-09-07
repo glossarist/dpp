@@ -1,0 +1,19 @@
+---
+termid: dpp-0070
+term: traceable asset
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: traceable asset
+definition: >-
+  traceable asset is any product or material (individually, in batches, or in trade units) that needs to be tracked along a value chain
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: UNECE Recommendation No. 46
+    type: adopted
+language_code: eng

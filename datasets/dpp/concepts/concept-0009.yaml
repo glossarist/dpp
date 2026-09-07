@@ -1,0 +1,20 @@
+---
+termid: dpp-0009
+term: identification
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: identification
+definition: >-
+  process of recognizing an object in a particular domain as distinct from other objects
+sources:
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.3"
+    type: authoritative
+  - origin:
+      ref: EN ISO/IEC 24760-1
+      clause: "3.2.1"
+    type: adopted
+language_code: eng

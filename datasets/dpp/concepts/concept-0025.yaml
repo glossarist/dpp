@@ -1,0 +1,22 @@
+---
+termid: dpp-0025
+term: RAIN RFID
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: RAIN RFID
+  - type: expression
+    normative_status: admitted
+    designation: UHF RFID
+definition: >-
+  passive UHF radio-frequency identification (term 3.15)
+notes:
+  - >-
+    Source entry heading: “RAIN RFID (UHF RFID) per ISO/IEC 18000-63”.
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.16"
+    type: authoritative
+language_code: eng

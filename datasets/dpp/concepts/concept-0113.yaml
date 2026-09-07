@@ -1,0 +1,20 @@
+---
+termid: dpp-0113
+term: service
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: service
+definition: >-
+  distinct part of the functionality that is provided by an entity through interfaces
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.20"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023; IEC 60050-741:2020"
+      clause: "741-01-28"
+    type: adopted
+language_code: eng

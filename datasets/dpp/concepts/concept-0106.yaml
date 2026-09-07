@@ -1,0 +1,24 @@
+---
+termid: dpp-0106
+term: digital twin
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: digital twin
+definition: >-
+  digital representation, sufficient to meet the requirements of a set of use cases
+notes:
+  - >-
+    In this context, the entity in the definition of digital representation is typically an asset.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.12"
+    type: authoritative
+  - origin:
+      ref: "IIC Vocabulary IIC:IIVOC:V2.3:20201025"
+    type: adapted
+    modification: >-
+      Adapted: “an asset, process, or system” was changed to “an asset”.
+language_code: eng

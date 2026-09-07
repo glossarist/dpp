@@ -1,0 +1,20 @@
+---
+termid: dpp-0118
+term: system
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: system
+definition: >-
+  interacting, interrelated, or interdependent elements forming a complex whole
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.25"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023; IEC TS 62443-1-1:2009"
+      clause: "3.2.123"
+    type: adopted
+language_code: eng

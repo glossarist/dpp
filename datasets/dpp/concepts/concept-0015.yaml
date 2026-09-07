@@ -1,0 +1,16 @@
+---
+termid: dpp-0015
+term: resolution
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: resolution
+definition: >-
+  process in which an identifier is translated or mapped to another identifier, associated information or metadata about the object it represents
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.18"
+    type: authoritative
+language_code: eng

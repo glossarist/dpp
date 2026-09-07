@@ -1,0 +1,23 @@
+---
+termid: dpp-0133
+term: active twin
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: active twin
+definition: >-
+  digital twin in which the object self-reports under device keys, making truth near-continuous, freshness bounded and detectable, and shifting the binding question from who saw the object to who attests the sensor
+notes:
+  - >-
+    Corresponds to capability classes S2 (logged contact) and S3 (connected).
+  - >-
+    Measurement validity becomes load-bearing: sensor calibration, uncertainty of self-reported values and registered units; health status is a derived verdict.
+  - >-
+    Profiles declare, per data element, the required truth mode — attest-sampled, self-committed, or both with precedence.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Passive twin → active twin: the paradigm axis"
+    type: proposed
+language_code: eng

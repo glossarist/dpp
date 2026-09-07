@@ -1,0 +1,25 @@
+---
+termid: dpp-0007
+term: Unique Identifier
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: Unique Identifier
+definition: >-
+  identifier which is guaranteed to be unique among all identifiers used for those objects and for a specific purpose
+notes:
+  - >-
+    For more information, see ISO/IEC 15459-1.
+  - >-
+    Harmonization note (UniDPP): EN 18219:2026 and EN 18220:2026 define “unique identifier” as a string of characters required to be unique; see concept dpp-0006.
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.3"
+    type: authoritative
+  - origin:
+      ref: "ISO 29404:2015"
+      clause: "3.26"
+    type: adopted
+language_code: eng

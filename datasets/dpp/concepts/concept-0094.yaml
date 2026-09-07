@@ -1,0 +1,19 @@
+---
+termid: dpp-0094
+term: result
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: result
+definition: >-
+  return value after the execution of a method (3.3)
+examples:
+  - >-
+    the DPP
+sources:
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.5"
+    type: authoritative
+language_code: eng

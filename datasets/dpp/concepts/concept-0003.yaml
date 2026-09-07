@@ -1,0 +1,20 @@
+---
+termid: dpp-0003
+term: unique product identifier
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: unique product identifier
+definition: >-
+  unique string of characters for the identification of a product that
+  also enables a web link to the digital product passport
+sources:
+  - origin:
+      ref: EN 18246 (prEN 18246:2025)
+      clause: "3.3"
+    type: authoritative
+  - origin:
+      ref: EN 18219:2026
+    type: lineage
+language_code: eng

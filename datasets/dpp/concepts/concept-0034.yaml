@@ -1,0 +1,16 @@
+---
+termid: dpp-0034
+term: digital product passport service provider
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: digital product passport service provider
+definition: >-
+  natural or legal person that is an independent third party authorized by the economic operator (3.1) that places the product on the market or puts it into service and that processes the digital product passport data for that product for the purpose of making such data available to economic operators and other relevant actors with a right to access those data
+sources:
+  - origin:
+      ref: "EN 18221:2026"
+      clause: "3.3"
+    type: authoritative
+language_code: eng

@@ -1,0 +1,22 @@
+---
+termid: dpp-0028
+term: batch
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: batch
+definition: >-
+  subset of a model (3.1.11) that is grouped by an economic operator based on common characteristics
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.1"
+    type: authoritative
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.3"
+    type: authoritatives-equivalent
+    modification: >-
+      Internal cross-reference decoration differs (“term 3.10”); the definition is equivalent.
+language_code: eng

@@ -1,0 +1,16 @@
+---
+termid: dpp-0037
+term: issuing agency
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: issuing agency
+definition: >-
+  organisation entrusted by a Registration Authority (RA) to manage unique identification schemes
+sources:
+  - origin:
+      ref: "EN 18219:2026"
+      clause: "3.1.8"
+    type: authoritative
+language_code: eng

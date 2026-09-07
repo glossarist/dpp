@@ -1,0 +1,15 @@
+---
+dataset:
+  name: dpp
+  title: Digital Product Passport — Terminology
+  organization: UniDPP (CalConnect-originated, multi-body stewardship)
+  status: working dataset
+sections:
+- digital-product-passport
+- identity-and-carriers
+- actors-and-issuance
+- lifecycle-and-events
+- trust-and-verification
+- semantics-and-profiles
+- measurement
+- framework-terms

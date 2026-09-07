@@ -1,0 +1,16 @@
+---
+termid: dpp-0050
+term: yarn producer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: yarn producer
+definition: >-
+  company or company function that produces yarns from raw material; it has mainly Fabric and Knitwear producers as customers (Apparel Producers sometimes)
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.16"
+    type: authoritative
+language_code: eng

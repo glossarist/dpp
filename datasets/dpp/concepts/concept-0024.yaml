@@ -1,0 +1,19 @@
+---
+termid: dpp-0024
+term: radio-frequency identification
+section: identity-and-carriers
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: radio-frequency identification
+  - type: abbreviation
+    normative_status: preferred
+    designation: RFID
+definition: >-
+  identification technology that uses electromagnetic fields to automatically identify and track tags attached to objects
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.15"
+    type: authoritative
+language_code: eng

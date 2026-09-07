@@ -1,0 +1,20 @@
+---
+termid: dpp-0103
+term: component
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: component
+definition: >-
+  product used as a constituent in an assembled product, system, or plant
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.9"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023; IEC 61666:2010+AMD1:2021 CSV"
+      clause: "3.6"
+    type: adopted
+language_code: eng

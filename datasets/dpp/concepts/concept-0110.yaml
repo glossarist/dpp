@@ -1,0 +1,26 @@
+---
+termid: dpp-0110
+term: operation
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: operation
+definition: >-
+  executable realization of a function
+notes:
+  - >-
+    The term method is synonymous to operation.
+  - >-
+    An operation has a name and a list of parameters [ISO 19119:2005, 4.1.3].
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.17"
+    type: authoritative
+  - origin:
+      ref: Glossary Industrie 4.0
+    type: adapted
+    modification: >-
+      Editorial changes.
+language_code: eng

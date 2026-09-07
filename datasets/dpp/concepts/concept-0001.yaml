@@ -1,0 +1,54 @@
+---
+termid: dpp-0001
+term: digital product passport
+section: digital-product-passport
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: digital product passport
+  - type: abbreviation
+    normative_status: preferred
+    designation: DPP
+definition: >-
+  digital record of product characteristics throughout its life cycle
+notes:
+  - >-
+    Example characteristics include environmental sustainability, environmental impact, and recyclability.
+  - >-
+    Harmonization note (UniDPP): the variant of this definition extended by accessibility via electronic means through a data carrier is recorded under concept dpp-0004.
+sources:
+  - origin:
+      ref: "EN 18223:2026"
+      clause: "3.4"
+    type: authoritative
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.9"
+    type: authoritatives-equivalent
+    modification: >-
+      The source prints “environment sustainability” in the note; the definition is equivalent.
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.7"
+    type: authoritatives-equivalent
+    modification: >-
+      The source prints “lifecycle” as one word; the definition is equivalent.
+  - origin:
+      ref: "EN 18221:2026"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: "EN 18222:2026"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: "EN 18246 (prEN 18246:2025)"
+      clause: "3.2"
+    type: authoritative
+  - origin:
+      ref: ISO/AWI 25534-1 (2026-09-05 draft)
+      clause: "3.1"
+    type: conflicting
+    modification: >-
+      The ISO working draft defines DPP as “a concept or technology which enables sharing of product related information”; this dataset records the definitional conflict for harmonization under the proposed Part 1 (Vocabulary).
+language_code: eng

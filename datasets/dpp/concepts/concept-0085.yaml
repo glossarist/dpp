@@ -1,0 +1,26 @@
+---
+termid: dpp-0085
+term: electronically signed data construct
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: electronically signed data construct
+  - type: abbreviation
+    normative_status: preferred
+    designation: ESDC
+definition: >-
+  structured data set containing the header, payload, signature and optional data fields
+notes:
+  - >-
+    The payload type and issuer identity are included in the header.
+  - >-
+    An ESDC is a machine-readable code.
+  - >-
+    An ESDC can contain non-signed data elements.
+sources:
+  - origin:
+      ref: "EN 18246 (prEN 18246:2025)"
+      clause: "3.1"
+    type: authoritative
+language_code: eng

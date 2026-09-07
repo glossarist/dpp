@@ -1,0 +1,21 @@
+---
+termid: dpp-0130
+term: derived passport
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: derived passport
+definition: >-
+  passport issued as the output of a transformation event by an actor accredited for the regulated claims it contains, hash-linking its input passports
+notes:
+  - >-
+    Only accredited actors may issue derived passports for regulated claims (the notified-actor pattern of EN 18239).
+  - >-
+    Children of a split carry a derived-from reference and quantity carve-outs, with the sum of children not exceeding the parent (remainder semantics).
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Semantic exchange, stamps, and the transformation algebra"
+    type: proposed
+language_code: eng

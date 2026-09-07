@@ -1,0 +1,19 @@
+---
+termid: dpp-0033
+term: economic operator
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: economic operator
+definition: >-
+  manufacturer, authorized representative, importer, distributor, dealer or fulfilment service provider
+notes:
+  - >-
+    Harmonization note (UniDPP): EN 18219:2026 and EN 18220:2026 add the qualifier “that places the product on the market”; see concept dpp-0032.
+sources:
+  - origin:
+      ref: "EN 18221:2026"
+      clause: "3.1"
+    type: authoritative
+language_code: eng

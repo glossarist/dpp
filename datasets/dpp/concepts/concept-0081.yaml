@@ -1,0 +1,16 @@
+---
+termid: dpp-0081
+term: PIA
+section: trust-and-verification
+terms:
+  - type: abbreviation
+    normative_status: preferred
+    designation: PIA
+definition: >-
+  RFID Privacy Impact Assessment Process
+sources:
+  - origin:
+      ref: "EN 18220:2026"
+      clause: "3.13"
+    type: authoritative
+language_code: eng

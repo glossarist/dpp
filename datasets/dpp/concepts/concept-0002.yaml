@@ -1,0 +1,23 @@
+---
+termid: dpp-0002
+term: controlled DPP data
+section: trust-and-verification
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: controlled DPP data
+definition: >-
+  information on digital product passport whose access is controlled based on the user's access rights
+notes:
+  - >-
+    User in the sense of a person who interacts with a system, product or service.
+sources:
+  - origin:
+      ref: "EN 18239 (prEN 18239:2025)"
+      clause: "3.1"
+    type: authoritative
+  - origin:
+      ref: "EN 18216:2026"
+      clause: "3.8"
+    type: authoritative
+language_code: eng

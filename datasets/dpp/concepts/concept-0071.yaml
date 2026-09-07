@@ -1,0 +1,27 @@
+---
+termid: dpp-0071
+term: textile product
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: textile product
+  - type: expression
+    normative_status: admitted
+    designation: product
+definition: >-
+  product made mainly of textile fibres, yarns and/or fabrics and intended to be used, as such or in conjunction with other textile or non-textile elements
+notes:
+  - >-
+    These articles can contain non-textile parts, such as plastics (e.g. buttons and membrane or coatings) or metals.
+  - >-
+    Source entry heading: “textile product – product”.
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.4"
+    type: authoritative
+  - origin:
+      ref: "ISO 5157:2023"
+    type: adopted
+language_code: eng

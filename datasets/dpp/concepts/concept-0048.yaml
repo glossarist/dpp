@@ -1,0 +1,16 @@
+---
+termid: dpp-0048
+term: producer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: producer
+definition: >-
+  company or company function that produces final or non-final fashion products (yarns, fabrics, garments, accessories, footwear, etc.); its industrial process has in input materials and in output components or final fashion goods for the business customers or final customers
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.14"
+    type: authoritative
+language_code: eng

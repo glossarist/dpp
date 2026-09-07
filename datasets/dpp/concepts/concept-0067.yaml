@@ -1,0 +1,19 @@
+---
+termid: dpp-0067
+term: closed loop system
+section: lifecycle-and-events
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: closed loop system
+definition: >-
+  system by which products or resources are used and then recovered and turned into new products or recovered resources, without losing their inherent properties
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.25"
+    type: authoritative
+  - origin:
+      ref: "ISO 59004:2024"
+    type: adopted
+language_code: eng

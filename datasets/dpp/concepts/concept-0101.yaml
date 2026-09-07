@@ -1,0 +1,28 @@
+---
+termid: dpp-0101
+term: capability
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: capability
+definition: >-
+  implementation-independent potential of a component to achieve an effect within a domain
+notes:
+  - >-
+    Capabilities can be orchestrated and structured hierarchically.
+  - >-
+    Capabilities can be made executable via services.
+  - >-
+    The impact manifests itself in a measurable effect within the physical world.
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.7"
+    type: authoritative
+  - origin:
+      ref: Glossary Industrie 4.0
+    type: adapted
+    modification: >-
+      Removed “Industrie 4.0” from “Industrie 4.0 component” and minor changes.
+language_code: eng

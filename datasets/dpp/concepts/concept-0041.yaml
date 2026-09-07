@@ -1,0 +1,22 @@
+---
+termid: dpp-0041
+term: customer
+section: actors-and-issuance
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: customer
+definition: >-
+  organization or person that receives a product
+notes:
+  - >-
+    The customer may be the user or a distributor [SOURCE: ISO 9000].
+sources:
+  - origin:
+      ref: "CWA 18291:2025"
+      clause: "3.23"
+    type: authoritative
+  - origin:
+      ref: ISO 9000
+    type: adopted
+language_code: eng

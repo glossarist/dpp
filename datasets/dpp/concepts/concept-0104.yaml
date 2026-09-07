@@ -1,0 +1,19 @@
+---
+termid: dpp-0104
+term: concept
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: concept
+definition: >-
+  unit of knowledge created by a unique combination of characteristics
+sources:
+  - origin:
+      ref: "IDTA-01001-3.2:2026 (Specification of the Asset Administration Shell — Part 1: Metamodel)"
+      clause: "1.1.10"
+    type: authoritative
+  - origin:
+      ref: "IEC 63278-1:2023; IEC 61360-1:2016, 3.1.8; ISO 22274:2013, 3.7"
+    type: adopted
+language_code: eng

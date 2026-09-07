@@ -1,0 +1,16 @@
+---
+termid: dpp-0089
+term: technical interoperability
+section: semantics-and-profiles
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: technical interoperability
+definition: >-
+  ability that covers the applications and infrastructures linking systems and services
+sources:
+  - origin:
+      ref: "EN 18223:2026"
+      clause: "3.3"
+    type: authoritative
+language_code: eng

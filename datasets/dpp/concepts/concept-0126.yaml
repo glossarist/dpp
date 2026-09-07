@@ -1,0 +1,23 @@
+---
+termid: dpp-0126
+term: projection
+section: framework-terms
+terms:
+  - type: expression
+    normative_status: preferred
+    designation: projection
+definition: >-
+  deterministic, registered and legally cited view of the testimonial record of a governed digital twin, computed under a profile from the event-sourced change log
+notes:
+  - >-
+    The passport is the legal materialized view of the twin; the twin is the source of truth.
+  - >-
+    Notarized snapshots support as-of queries, which answer what was legally true at a given time.
+  - >-
+    Any conforming twin can emit the view; the projection is defined representation-neutrally.
+sources:
+  - origin:
+      ref: UniDPP PLAN (2026-09)
+      clause: "Composition, projection, and offline operation"
+    type: proposed
+language_code: eng
