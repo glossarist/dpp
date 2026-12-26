@@ -2,7 +2,7 @@ PATH
   remote: .
   specs:
     unidpp_glossarist (0.1.1)
-      lutaml (~> 0.12.0)
+      lutaml (~> 0.12.48)
 
 GEM
   remote: https://rubygems.org/
@@ -160,7 +160,7 @@ GEM
       lutaml (~> 0.12.0)
       thor
     logger (1.7.0)
-    lutaml (0.12.36)
+    lutaml (0.12.48-aarch64-linux-gnu)
       base64 (>= 0.1.1)
       bigdecimal
       canon
@@ -169,7 +169,72 @@ GEM
       moxml (~> 0.6.55)
       ostruct
       parsanol (~> 1.7)
-      rb_sys (~> 0.9.130)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-aarch64-linux-musl)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-arm-linux-gnu)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-arm-linux-musl)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-arm64-darwin)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-x86_64-darwin)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
+      rubyzip (~> 3.7)
+      thor (~> 1.4)
+    lutaml (0.12.48-x86_64-linux-gnu)
+      base64 (>= 0.1.1)
+      bigdecimal
+      canon
+      concurrent-ruby
+      liquid (~> 5.14)
+      moxml (~> 0.6.55)
+      ostruct
+      parsanol (~> 1.7)
       rubyzip (~> 3.7)
       thor (~> 1.4)
     lutaml-hal (0.2.10)
@@ -268,9 +333,6 @@ GEM
     rack (3.2.9)
     rainbow (3.1.1)
     rake (13.4.2)
-    rake-compiler-dock (1.12.0)
-    rb_sys (0.9.130)
-      rake-compiler-dock (= 1.12.0)
     rdf (3.3.1)
       bcp47_spec (~> 0.2)
       link_header (~> 0.0, >= 0.0.8)
@@ -522,7 +584,13 @@ CHECKSUMS
   loc_marc (0.2.2) sha256=354800106c474fba5a38641b81cddcfea5c62a28c7f9cba5bdce4f1a9f660896
   loc_mods (0.3.2) sha256=5ab42853090c726543947fb8b33e358c1c82f061608992551b978c7a3e982a54
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
-  lutaml (0.12.36) sha256=e39579362d361671748d3b1907b87b38c45b764dcf3fdffc8da2e4d5712d18a6
+  lutaml (0.12.48-aarch64-linux-gnu) sha256=0654ef482becebda4beb22d8834643b58a3758fb0aae89f4aa51d9848f64a3d9
+  lutaml (0.12.48-aarch64-linux-musl) sha256=233637cca6f32a2f40e3c2a94414bdc61b3b8912b1288d839bdf74c14577e758
+  lutaml (0.12.48-arm-linux-gnu) sha256=0ecf204c3b7dae6bc96f6d613556bc929e3e300c6da9f557368a5203e64746cd
+  lutaml (0.12.48-arm-linux-musl) sha256=fa585ba4e859cbed7dae42db6942c6817c53e743dde063ffd09b3009309b681c
+  lutaml (0.12.48-arm64-darwin) sha256=ab39ac877aa37ab404a01fe255241b7554be171545cf0257b6727aff9a877a45
+  lutaml (0.12.48-x86_64-darwin) sha256=8facd188203218f7eb7d8d7afd2feb114cadfa27c4f19beb4b77be552e0b5449
+  lutaml (0.12.48-x86_64-linux-gnu) sha256=2c9bb7fbcc036e1bdf0c48c9d70b616e5bb21a00d4cd51ecdcf52ed32738f788
   lutaml-hal (0.2.10) sha256=cacffcad797810371175e2aacde0e7f5587ee3504d8c86576f568c74181fe2f3
   lutaml-store (0.3.17) sha256=b42249a17783666d38efc14585547dd834109ca67215e1949b9ba862a4f0907d
   matrix (0.4.3) sha256=a0d5ab7ddcc1973ff690ab361b67f359acbb16958d1dc072b8b956a286564c5b
@@ -572,8 +640,6 @@ CHECKSUMS
   rack (3.2.9) sha256=8235c1d08f0c461bedcff4413bbeba888173e5b09e1332ae951c98f0ee460dcc
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  rake-compiler-dock (1.12.0) sha256=f13205c2738f3d2053afcd03491a9e4541b22a59a0bfc53fc8bc883bd8188023
-  rb_sys (0.9.130) sha256=7d486d99c1da02635515deaf9860fc5aea90bb4ab2589b2deec7fdc7d3548615
   rdf (3.3.1) sha256=dda6a2c95198915fc63d66ee270e35d4a76d431720747a2cf97ecd92062fa150
   rdf-aggregate-repo (3.3.0) sha256=5693ccabf4dbbec7113c95e9aab028311f19d6022764fdebc6327f9d55a9efdc
   rdf-turtle (3.3.0) sha256=10320428670be3510364195e68e365b888c458c4a462cfc8c28cdffccc64f699
